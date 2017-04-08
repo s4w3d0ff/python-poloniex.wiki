@@ -5,7 +5,6 @@
 - `Secret`: str, corresponding `Key` secret hash [_optional_ if making _public_ api calls]  
 - `timeout`: int, time in seconds to wait for a response from poloniex before raising `requests.exceptions.Timeout`  
 - `coach`: obj or bool, a call limiter that restricts calls to 6 calls per second. [default: internal coach is used]  
-- `loglevel`: obj, logging level to set the `Poloniex` object (and `requests` module)  
 - `jsonNums`: obj, data type to use for parsing floats and ints [default:str]  
 
 ### Example Uses:
