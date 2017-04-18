@@ -1,4 +1,4 @@
-#### `poloniex.Poloniex(Key='', Secret='', timeout=3, coach=True, loglevel=False, jsonNums=False)`:  
+#### `poloniex.Poloniex(Key='', Secret='', timeout=3, coach=True, jsonNums=False)`:  
 ##### An instance of the `poloniex.Poloniex` class is used to make api calls to poloniex.com and return the decoded json message. The `Poloniex` class has the following parameters (_all parameters are optional_):
 
 - `Key`: str, api key supplied by poloniex.com [_optional_ if making _public_ api calls]  
@@ -15,7 +15,7 @@ By default, the `Poloniex` object has no `Key` or `Secret` defined (so it can be
 ```python
 import poloniex
 poloniex.Poloniex().returnTicker() # returns ticker
-poloniex.Poloniex().returnBalances() # ValueError: "A Key and Secret needed!"
+poloniex.Poloniex().returnBalances() # PoloniexError: "A Key and Secret needed!"
 poloniex.Poloniex(Key='my-api-key', Secret='superlongsecrethashforyourkey').returnBalances() # returns balances
 ```
 
