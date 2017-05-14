@@ -3,9 +3,9 @@ An instance of the `poloniex.Poloniex` class is used to make api calls to poloni
 
 The `Poloniex` class has the following parameters (_all parameters are optional_): 
  
-`poloniex.Poloniex(Key='', Secret='', timeout=3, coach=True, jsonNums=False)`
-- `Key`: str, api key supplied by poloniex.com [_optional_ if making _public_ api calls]  
-- `Secret`: str, corresponding `Key` secret hash [_optional_ if making _public_ api calls]  
+`poloniex.Poloniex(key='', secret='', timeout=3, coach=True, jsonNums=False)`
+- `key`: str, api key supplied by poloniex.com [_optional_ if making _public_ api calls]  
+- `secret`: str, corresponding `Key` secret hash [_optional_ if making _public_ api calls]  
 - `timeout`: int, time in seconds to wait for a response from poloniex before raising `requests.exceptions.Timeout`  
 - `coach`: obj or bool, a call limiter that restricts calls to 6 calls per second. [default: internal coach is used]  
 - `jsonNums`: obj, data type to use for parsing floats and ints [default:str]  
@@ -19,7 +19,7 @@ By default, the `Poloniex` object has no `Key` or `Secret` defined (so it can be
 import poloniex
 poloniex.Poloniex().returnTicker() # returns ticker
 poloniex.Poloniex().returnBalances() # PoloniexError: "A Key and Secret needed!"
-poloniex.Poloniex(Key='my-api-key', Secret='superlongsecrethashforyourkey').returnBalances() # returns balances
+poloniex.Poloniex(key='my-api-key', secret='superlongsecrethashforyourkey').returnBalances() # returns balances
 ```
 
 ### Using the `Coach`:
