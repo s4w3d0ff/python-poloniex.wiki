@@ -3,7 +3,7 @@ An instance of the `poloniex.Poloniex` class is used to make api calls to poloni
 
 The `Poloniex` class has the following parameters (_all parameters are optional_): 
  
-`poloniex.Poloniex(key='', secret='', timeout=3, coach=True, jsonNums=False)`
+`poloniex.Poloniex(key='', secret='', timeout=None, coach=True, jsonNums=False)`
 - `key`: str, api key supplied by poloniex.com [_optional_ if making _public_ api calls]  
 - `secret`: str, corresponding `Key` secret hash [_optional_ if making _public_ api calls]  
 - `timeout`: int, time in seconds to wait for a response from poloniex before raising `requests.exceptions.Timeout` (default: None)  
