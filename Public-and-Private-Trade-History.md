@@ -1,0 +1,1 @@
+Poloniex has 2 api commands with the same name (`returnTradeHistory`). To work around this issue, this wrapper uses the names `returnTradeHistory` for private trade history, and `marketTradeHist` for public trade history.
