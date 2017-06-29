@@ -1,5 +1,5 @@
 
-An instance of the `poloniex.Poloniex` class is used to make api calls to poloniex.com and return the decoded json message.  
+An instance of the `poloniex.Poloniex` class is used to make api calls to poloniex.com and return the decoded json message. 99.99% of known api commands are 'mapped' into the `Poloniex` object (with the exception of the _public_ `returnTradeHistory` which is named `marketTradeHist`).
 
 The `Poloniex` class has the following parameters (_all parameters are optional_): 
  
@@ -34,6 +34,6 @@ polo2 = Poloniex(coach=myCoach)
 # now both 'polo1' and 'polo2' will use 'myCoach' to restrict api calls
 ```
 
-The `Poloniex` class has a built-in retry method that will capture `requests.exceptions.RequestsException`s, including `requests.exceptions.Timeout` (if a timeout has been set), and attempt to make the api call again. Between each retry the method waits a few seconds. The wait pattern is: 0, 2, 5, 30 seconds. If the exception is still being raised after the retry wait list is exhausted, the wrapper stops trying the call and raises an `PoloniexError`.
+### Auto retry:
 
-99.99% of known api commands are 'mapped' into the `Poloniex` object (with the exception of the _public_ `returnTradeHistory` which is named `marketTradeHist`).
+The `Poloniex` class has a built-in retry method that will capture `requests.exceptions.RequestsException`s, including `requests.exceptions.Timeout` (if a timeout has been set), and attempt to make the api call again. Between each retry the method waits a few seconds. The wait pattern is: 0, 2, 5, 30 seconds. If the exception is still being raised after the retry wait list is exhausted, the wrapper stops trying the call and raises an `PoloniexError`.
