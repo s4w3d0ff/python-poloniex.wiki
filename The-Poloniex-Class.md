@@ -23,7 +23,7 @@ poloniex.Poloniex(key='my-api-key', secret='superlongsecrethashforyourkey').retu
 ```
 NOTE: Using the wrapper in this way will, for the most part, render the internal coach useless.
 
-### Using the `Coach`:
+#### Using the `Coach`:
 Each instance of the `Poloniex` class will have a `poloniex.Coach` created on init. If you wish to create multiple `Poloniex` objects that are using the same `Coach` instance, you can pass an instance of `Coach` as an argument, and the `Poloniex` object will use that coach.
 
 ```python
@@ -34,6 +34,6 @@ polo2 = Poloniex(coach=myCoach)
 # now both 'polo1' and 'polo2' will use 'myCoach' to restrict api calls
 ```
 
-### Auto retry:
+#### Auto retry:
 
 The `Poloniex` class has a built-in retry method that will capture `requests.exceptions.RequestsException`s, including `requests.exceptions.Timeout` (if a timeout has been set), and attempt to make the api call again. Between each retry the method waits a few seconds. The wait pattern is: 0, 2, 5, 30 seconds. If the exception is still being raised after the retry wait list is exhausted, the wrapper stops trying the call and raises an `PoloniexError`.
