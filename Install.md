@@ -1,6 +1,10 @@
 ## Pip Installation:
 Python-poloniex uses the standard `setuptools` module. Installation can be achieved in a variety of ways using pip. If installing on python3 just replace the `pip` command with `pip3`.
 
+**Latest release from pypi:**
+```
+pip install poloniexapi
+```
 **Choose and install a release from:**
 https://github.com/s4w3d0ff/python-poloniex/releases
 ```
